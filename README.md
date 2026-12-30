@@ -1,4 +1,4 @@
-# 🌑 Jorge Medeiros | Desenvolvedor Full Stack
+# 🌑 Jorge Medeiros | Engenheiro de Software Full Stack
 
 <div align="center">
   
