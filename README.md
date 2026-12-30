@@ -28,7 +28,7 @@
 > "Theory and practice sometimes clash. And when they do, theory loses. Every single time."
 — Linus Torvalds<br>
 
-Desenvolvedor Python/JavaScript Full Stack com práticas em Engenharia de Software. <br>
+Engenheiro de Software Python/JavaScript Full Stack. <br>
 Priorizo a lógica, análise e precisão na construção de soluções robustas e escaláveis. <br>
 Entusiasta de software livre e Linux.<br>
 
